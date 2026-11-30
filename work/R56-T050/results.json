@@ -1,0 +1,116 @@
+{
+  "task": "R56-T050",
+  "page": "/learn/backgrounds-borders/size.html",
+  "command": "node tests/course/r56-t050.mjs",
+  "toolVersions": {
+    "node": "v24.22.1",
+    "playwright": "1.49.1"
+  },
+  "baseline": "Feature is background-size: computed 100px 192px, balloons.jpg 640x427 loads. Source page has no fallback, so the absent path is tested on a stubbed fixture in the test (CSS.supports stubbed to false) — fallback text appears and the size control is disabled. No source change.",
+  "checks": [
+    {
+      "name": "#reset is present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "supported: CSS.supports background-size",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "supported: computed background-size is 100px 192px",
+      "actual": "100px 192px",
+      "expected": "100px 192px",
+      "pass": true
+    },
+    {
+      "name": "supported: background-repeat is no-repeat",
+      "actual": "no-repeat",
+      "expected": "no-repeat",
+      "pass": true
+    },
+    {
+      "name": "supported: background image is balloons.jpg",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "supported: balloons image loads (640x427)",
+      "actual": "640x427",
+      "expected": "640x427",
+      "pass": true
+    },
+    {
+      "name": "edited: background-size changes to 200px 96px",
+      "actual": "200px 96px",
+      "expected": "200px 96px",
+      "pass": true
+    },
+    {
+      "name": "after Reset: background-size is 100px 192px again",
+      "actual": "100px 192px",
+      "expected": "100px 192px",
+      "pass": true
+    },
+    {
+      "name": "after Reset: CSS editor is back to the original text",
+      "actual": ".box {\n  background-image: url(balloons.jpg);\n  background-repeat: no-repeat;\n  background-size: 100px 10em;\n}",
+      "expected": ".box {\n  background-image: url(balloons.jpg);\n  background-repeat: no-repeat;\n  background-size: 100px 10em;\n}",
+      "pass": true
+    },
+    {
+      "name": "fallback fixture: feature reported present first",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "fallback fixture: fallback hidden when supported",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "fallback fixture: control enabled when supported",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "fallback fixture: feature reported absent after stub",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "fallback fixture: fallback text appears when absent",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "fallback fixture: fallback text is explicit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "fallback fixture: control disabled when absent",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "no unexpected page errors",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    }
+  ],
+  "failures": 0,
+  "passed": true
+}
