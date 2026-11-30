@@ -1,0 +1,122 @@
+{
+  "task": "R56-T046",
+  "page": "/editable-samples/pages/font/index.html",
+  "command": "node tests/course/r56-t046.mjs",
+  "toolVersions": {
+    "node": "v24.22.1",
+    "playwright": "1.49.1"
+  },
+  "baseline": "Page already behaved as documented; regression test only, no source change.",
+  "checks": [
+    {
+      "name": "#editor is visible",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "#output is visible",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "#editor-content holds the initial CSS",
+      "actual": "font: italic 1.5em cursive;",
+      "expected": "font: italic 1.5em cursive;",
+      "pass": true
+    },
+    {
+      "name": "#example-element text is present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "baseline font-style is italic",
+      "actual": "italic",
+      "expected": "italic",
+      "pass": true
+    },
+    {
+      "name": "baseline font-size is 24px (1.5em)",
+      "actual": "24px",
+      "expected": "24px",
+      "pass": true
+    },
+    {
+      "name": "baseline font-family is cursive",
+      "actual": "cursive",
+      "expected": "cursive",
+      "pass": true
+    },
+    {
+      "name": "Reset is hidden before any edit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "CodeMirror editor is ready",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "edited font-style is normal",
+      "actual": "normal",
+      "expected": "normal",
+      "pass": true
+    },
+    {
+      "name": "edited font-size is 32px (2em)",
+      "actual": "32px",
+      "expected": "32px",
+      "pass": true
+    },
+    {
+      "name": "edited font-family is serif",
+      "actual": "serif",
+      "expected": "serif",
+      "pass": true
+    },
+    {
+      "name": "Reset appears after an edit",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "after Reset font-style is italic again",
+      "actual": "italic",
+      "expected": "italic",
+      "pass": true
+    },
+    {
+      "name": "after Reset font-size is 24px again",
+      "actual": "24px",
+      "expected": "24px",
+      "pass": true
+    },
+    {
+      "name": "after Reset font-family is cursive again",
+      "actual": "cursive",
+      "expected": "cursive",
+      "pass": true
+    },
+    {
+      "name": "Reset hides again after Reset",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "no unexpected page errors",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    }
+  ],
+  "failures": 0,
+  "passed": true
+}
