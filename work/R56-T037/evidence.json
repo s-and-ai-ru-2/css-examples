@@ -1,0 +1,50 @@
+{
+  "task": "R56-T037",
+  "page": "flexbox/use-cases/cards.html",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "chromium": "159.0.8154.6"
+  },
+  "inputs": {
+    "url": "http://127.0.0.1:57933/flexbox/use-cases/cards.html",
+    "anchors": [
+      "#code",
+      "#reset"
+    ],
+    "cssEdit": ".card { display: flex; flex-direction: column; }\n.card .content { flex: 0 0 auto; }",
+    "htmlEdit": "<div class=\"cards\"><div class=\"card\"><div class=\"content\"><p>Single card only.</p></div><footer>Solo Footer</footer></div></div>"
+  },
+  "baseline": {
+    "observed": "cards.html already renders equal-height cards with bottom-aligned footers and working #code/#reset controls."
+  },
+  "checks": {
+    "initialMetrics": {
+      "cardCount": 2,
+      "cardHeights": [
+        324,
+        324
+      ],
+      "footerBottoms": [
+        353,
+        353
+      ],
+      "cardDisplay": "flex",
+      "contentFlexGrow": "1"
+    },
+    "editedMetrics": {
+      "footerBottoms": [
+        177,
+        353
+      ]
+    },
+    "htmlEditCount": 1,
+    "resetMetrics": {
+      "cardCount": 2,
+      "footerBottoms": [
+        353,
+        353
+      ]
+    },
+    "passed": true
+  }
+}
