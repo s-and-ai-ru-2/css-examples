@@ -1,0 +1,67 @@
+{
+  "task": "R56-T039",
+  "page": "flexbox/order/order.html",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "chromium": "159.0.8154.6"
+  },
+  "inputs": {
+    "anchors": [
+      "#code",
+      "#reset"
+    ],
+    "viewports": [
+      "1280x800 (desktop)",
+      "375x812 (mobile)"
+    ],
+    "reducedMotion": "emulated via Playwright context reducedMotion:'reduce'"
+  },
+  "baseline": {
+    "observed": "order.html is a non-animated static flexbox order demo with yellow :focus styling on .box > * a. The .box has width:500px so it overflows at 375px—this is intentional upstream behaviour; no motion is present."
+  },
+  "checks": {
+    "desktop": {
+      "layout": {
+        "reducedMotionMatches": true,
+        "animationCount": 0,
+        "display": "flex",
+        "flexDirection": "row",
+        "visualOrder": [
+          "3",
+          "5",
+          "1",
+          "2",
+          "4"
+        ]
+      },
+      "linkFocusTested": 5,
+      "codeTextareaFocus": {
+        "tag": "TEXTAREA",
+        "id": "",
+        "hasSize": true
+      }
+    },
+    "mobile": {
+      "layout": {
+        "reducedMotionMatches": true,
+        "animationCount": 0,
+        "display": "flex",
+        "flexDirection": "row",
+        "visualOrder": [
+          "3",
+          "5",
+          "1",
+          "2",
+          "4"
+        ]
+      },
+      "linkFocusTested": 5,
+      "codeTextareaFocus": {
+        "tag": "TEXTAREA",
+        "id": "",
+        "hasSize": true
+      }
+    },
+    "passed": true
+  }
+}
