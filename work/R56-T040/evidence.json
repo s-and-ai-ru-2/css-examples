@@ -1,0 +1,28 @@
+{
+  "task": "R56-T040",
+  "page": "editable-samples-2/pages/font/index.html",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "chromium": "159.0.8154.6"
+  },
+  "baseline": "Clicking .example-choice updates .selected and applies font shorthand to #example-element inside #output.",
+  "checks": {
+    "correctPage": {
+      "initial": {
+        "fontStyle": "normal",
+        "fontSize": "19.2px"
+      },
+      "afterClick": {
+        "secondSelected": true,
+        "fontStyle": "italic",
+        "fontSize": "32px"
+      },
+      "passed": true
+    },
+    "mutatedFixture": {
+      "mutation": "Removed exampleChoice.addEventListener('click', onChoose) in temporary route fixture",
+      "failedAsExpected": true,
+      "failureMessage": "Expected clicked choice to become .selected\n\nfalse !== true\n"
+    }
+  }
+}
