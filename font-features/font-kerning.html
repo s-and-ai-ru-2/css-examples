@@ -100,6 +100,33 @@
         font-size: 4rem;
         margin: 1.5rem 0;
       }
+
+      .support-status {
+        font-size: 0.9rem;
+        color: #2b4c65;
+        background-color: #eef4f8;
+        border-left: 4px solid #558abb;
+        padding: 0.5rem 0.75rem;
+        margin-top: 0.5rem;
+      }
+
+      .unsupported .support-status {
+        color: #7a2e00;
+        background-color: #fff4e5;
+        border-left-color: #c75000;
+      }
+
+      @supports not (font-kerning: normal) {
+        .demo1 .support-status::after {
+          content: " (CSS @supports: font-kerning not supported)";
+        }
+      }
+
+      @supports not (font-feature-settings: "kern" 1) {
+        .demo2 .support-status::after {
+          content: " (CSS @supports: font-feature-settings not supported)";
+        }
+      }
     </style>
     <style class="editable1">
       /* kerning: auto|normal|none */
@@ -151,6 +178,7 @@
           value="on"
           checked />
         <label for="demo1_control">Kerning active</label>
+        <p id="demo1_support" class="support-status" role="status"></p>
       </div>
       <div class="demo2">
         <section class="section section2">
@@ -179,6 +207,7 @@
           value="on"
           checked />
         <label for="demo2_control">Kerning active</label>
+        <p id="demo2_support" class="support-status" role="status"></p>
       </div>
     </div>
     <div class="playable-buttons">
@@ -202,6 +231,50 @@
     var cssCode2 = textareaCSS2.value;
     var demo1_active = document.getElementById("demo1_control");
     var demo2_active = document.getElementById("demo2_control");
+    var demo1_support = document.getElementById("demo1_support");
+    var demo2_support = document.getElementById("demo2_support");
+
+    function supportsCssProperty(prop, value) {
+      return (
+        typeof CSS !== "undefined" &&
+        typeof CSS.supports === "function" &&
+        CSS.supports(prop, value)
+      );
+    }
+
+    var kerningSupported = supportsCssProperty("font-kerning", "normal");
+    var featureSettingsSupported = supportsCssProperty(
+      "font-feature-settings",
+      '"kern" 1',
+    );
+
+    function applySupportState() {
+      if (!kerningSupported) {
+        demo1_active.checked = false;
+        demo1_active.disabled = true;
+        demo1_active.parentNode.classList.add("inactive", "unsupported");
+        demo1_support.textContent =
+          "Unsupported: font-kerning is not supported in this browser; kerning toggle is disabled.";
+      } else {
+        demo1_active.disabled = false;
+        demo1_active.parentNode.classList.remove("unsupported");
+        demo1_support.textContent =
+          "Supported: font-kerning is active in this browser.";
+      }
+
+      if (!featureSettingsSupported) {
+        demo2_active.checked = false;
+        demo2_active.disabled = true;
+        demo2_active.parentNode.classList.add("inactive", "unsupported");
+        demo2_support.textContent =
+          'Unsupported: font-feature-settings ("kern") is not supported in this browser; kerning toggle is disabled.';
+      } else {
+        demo2_active.disabled = false;
+        demo2_active.parentNode.classList.remove("unsupported");
+        demo2_support.textContent =
+          'Supported: font-feature-settings ("kern") is active in this browser.';
+      }
+    }
 
     function fillCode() {
       editable1.innerHTML = textareaCSS1.value;
@@ -215,14 +288,16 @@
       textareaCSS1.value = cssCode1;
       textareaHTML2.value = htmlCode2;
       textareaCSS2.value = cssCode2;
-      demo1_active.checked = true;
+      demo1_active.checked = kerningSupported;
       demo1_active.parentNode.classList.remove("inactive");
-      demo2_active.checked = true;
+      demo2_active.checked = featureSettingsSupported;
       demo2_active.parentNode.classList.remove("inactive");
+      applySupportState();
       fillCode();
     });
 
     demo1_active.addEventListener("change", function () {
+      if (this.disabled) return;
       if (this.checked) {
         this.parentNode.classList.remove("inactive");
       } else {
@@ -231,6 +306,7 @@
     });
 
     demo2_active.addEventListener("change", function () {
+      if (this.disabled) return;
       if (this.checked) {
         this.parentNode.classList.remove("inactive");
       } else {
@@ -242,6 +318,9 @@
     textareaCSS1.addEventListener("input", fillCode);
     textareaHTML2.addEventListener("input", fillCode);
     textareaCSS2.addEventListener("input", fillCode);
-    window.addEventListener("load", fillCode);
+    window.addEventListener("load", function () {
+      applySupportState();
+      fillCode();
+    });
   </script>
 </html>

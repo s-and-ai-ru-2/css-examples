@@ -1,0 +1,28 @@
+{
+  "name": "css-examples",
+  "version": "1.0.0",
+  "description": "Code examples that accompany various MDN CSS documentation pages.",
+  "main": "index.js",
+  "scripts": {
+    "test:t036": "node tests/course/r56-t036.mjs",
+    "test:t037": "node tests/course/r56-t037.mjs",
+    "test:t038": "node tests/course/r56-t038.mjs",
+    "test:t039": "node tests/course/r56-t039.mjs",
+    "test:t040": "node tests/course/r56-t040.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s-and-ai-ru-2/css-examples.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/s-and-ai-ru-2/css-examples/issues"
+  },
+  "homepage": "https://github.com/s-and-ai-ru-2/css-examples#readme",
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}

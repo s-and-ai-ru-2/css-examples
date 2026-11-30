@@ -1,0 +1,50 @@
+{
+  "task": "R56-T036",
+  "page": "font-features/font-kerning.html",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "chromium": "159.0.8154.6"
+  },
+  "inputs": {
+    "url": "http://127.0.0.1:57927/font-features/font-kerning.html",
+    "anchors": [
+      "#code1",
+      "#demo1_control",
+      "#code2",
+      "#demo2_control",
+      "#reset"
+    ],
+    "code1Edit": "<div class=\"container container1\"><p>Testing Kerning</p></div>",
+    "code2Edit": "<div class=\"container container2\"><p>Testing Kern</p></div>",
+    "unsupportedStub": "CSS.supports('font-kerning'|'font-feature-settings') -> false"
+  },
+  "baseline": {
+    "observedBeforeEdits": "No @supports rules or CSS.supports checks; #demo1_control and #demo2_control stayed enabled with no fallback message even when unsupported."
+  },
+  "checks": {
+    "featurePresent": {
+      "expected": "Controls enabled; font-kerning toggles normal/none; font-feature-settings toggles kern 1/0; #code1/#code2 live-update; reset restores",
+      "actual": {
+        "initialKerning": "normal",
+        "toggledKerning": "none",
+        "initialFeat": "\"kern\"",
+        "toggledFeat": "\"kern\" 0",
+        "editedCode1": "Testing Kerning",
+        "editedCode2": "Testing Kern",
+        "resetKerning": "normal",
+        "resetText1": "Puffy Pangolins"
+      },
+      "passed": true
+    },
+    "featureAbsent": {
+      "expected": "Controls disabled and explicit fallback text shown when CSS.supports returns false",
+      "actual": {
+        "d1Disabled": true,
+        "d2Disabled": true,
+        "d1SupportText": "Unsupported: font-kerning is not supported in this browser; kerning toggle is disabled.",
+        "d2SupportText": "Unsupported: font-feature-settings (\"kern\") is not supported in this browser; kerning toggle is disabled."
+      },
+      "passed": true
+    }
+  }
+}
