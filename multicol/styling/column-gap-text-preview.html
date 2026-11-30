@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Multicol example - column-gap safe text preview</title>
+    <style>
+      body {
+        font:
+          1.2em Helvetica,
+          Arial,
+          sans-serif;
+        margin: 20px;
+        padding: 0;
+      }
+
+      section {
+        width: 90%;
+        max-width: 700px;
+        border: 1px solid #4d4e53;
+        border-radius: 2px;
+        padding: 10px 14px 10px 10px;
+        margin-bottom: 10px;
+      }
+
+      .container {
+        column-count: 3;
+        column-gap: 40px;
+      }
+
+      #text-preview {
+        margin: 0;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 0.9rem;
+      }
+
+      textarea {
+        font-family: monospace;
+        display: block;
+        margin-bottom: 10px;
+        height: 110px;
+        background-color: #f4f7f8;
+        border: none;
+        border-left: 6px solid #558abb;
+        color: #4d4e53;
+        width: 90%;
+        max-width: 700px;
+        padding: 10px;
+        font-size: 90%;
+      }
+
+      .playable-buttons {
+        text-align: right;
+        width: 90%;
+        max-width: 700px;
+        padding: 5px 10px 5px 26px;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <div class="container">
+        <p id="text-preview"></p>
+      </div>
+    </section>
+    <label for="text-input">Plain-text column content (rendered safely via textContent):</label>
+    <textarea id="text-input">Veggies es bonus vobis, proinde vos postulo essum magis kohlrabi welsh onion daikon amaranth tatsoi tomatillo melon azuki bean garlic. Gumbo beet greens corn soko endive gumbo gourd.</textarea>
+    <div class="playable-buttons">
+      <input id="reset" type="button" value="Reset" />
+    </div>
+    <script>
+      var textInput = document.getElementById("text-input");
+      var textPreview = document.getElementById("text-preview");
+      var reset = document.getElementById("reset");
+      var defaultText = textInput.value;
+
+      function renderSafeText() {
+        textPreview.textContent = textInput.value;
+      }
+
+      reset.addEventListener("click", function () {
+        textInput.value = defaultText;
+        renderSafeText();
+      });
+
+      textInput.addEventListener("input", renderSafeText);
+      window.addEventListener("load", renderSafeText);
+    </script>
+  </body>
+</html>

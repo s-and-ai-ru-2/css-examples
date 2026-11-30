@@ -1,0 +1,23 @@
+{
+  "task": "R56-T038",
+  "page": "multicol/styling/column-gap.html",
+  "companionPage": "multicol/styling/column-gap-text-preview.html",
+  "toolVersions": {
+    "node": "v26.13.1",
+    "chromium": "159.0.8154.6"
+  },
+  "baseline": "column-gap.html is an HTML/CSS live playground using innerHTML for #code with no plain-text input; added isolated companion column-gap-text-preview.html using textContent.",
+  "checks": {
+    "multicolStyle": {
+      "columnCount": "3",
+      "columnGap": "40px"
+    },
+    "safeCheck": {
+      "textContent": "<img src=x onerror=\"window.__xssFired = true\">",
+      "imgCount": 0,
+      "xssFired": false
+    },
+    "resetRestored": true,
+    "passed": true
+  }
+}
