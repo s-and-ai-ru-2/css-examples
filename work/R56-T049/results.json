@@ -1,0 +1,104 @@
+{
+  "task": "R56-T049",
+  "page": "/learn/writing-modes/float.html",
+  "command": "node tests/course/r56-t049.mjs",
+  "toolVersions": {
+    "node": "v24.22.1",
+    "playwright": "1.49.1"
+  },
+  "baseline": "Preview box 200px inline-size, horizontal-tb; star image floats inline-start with 10px inline-end and block-end margins. Break was made only at runtime via the page editor (float: none) and undone with Reset. No source change.",
+  "checks": [
+    {
+      "name": "#reset is present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "correct: box inline-size is 200px",
+      "actual": "200px",
+      "expected": "200px",
+      "pass": true
+    },
+    {
+      "name": "correct: box writing-mode is horizontal-tb",
+      "actual": "horizontal-tb",
+      "expected": "horizontal-tb",
+      "pass": true
+    },
+    {
+      "name": "correct: image floats inline-start",
+      "actual": "inline-start",
+      "expected": "inline-start",
+      "pass": true
+    },
+    {
+      "name": "correct: image margin-inline-end is 10px",
+      "actual": "10px",
+      "expected": "10px",
+      "pass": true
+    },
+    {
+      "name": "correct: image margin-block-end is 10px",
+      "actual": "10px",
+      "expected": "10px",
+      "pass": true
+    },
+    {
+      "name": "correct: CSS editor holds the float rule",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "broken fixture: image float is none (regression visible)",
+      "actual": "none",
+      "expected": "none",
+      "pass": true
+    },
+    {
+      "name": "broken fixture: float differs from the correct state",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "after Reset: image floats inline-start again",
+      "actual": "inline-start",
+      "expected": "inline-start",
+      "pass": true
+    },
+    {
+      "name": "after Reset: box writing-mode is horizontal-tb again",
+      "actual": "horizontal-tb",
+      "expected": "horizontal-tb",
+      "pass": true
+    },
+    {
+      "name": "after Reset: box inline-size is 200px again",
+      "actual": "200px",
+      "expected": "200px",
+      "pass": true
+    },
+    {
+      "name": "after Reset: CSS editor is back to the original text",
+      "actual": ".box {\n  inline-size: 200px;\n  writing-mode: horizontal-tb;\n}\n\nimg{\n  float: inline-start;\n  margin-inline-end: 10px;\n  margin-block-end: 10px;\n}",
+      "expected": ".box {\n  inline-size: 200px;\n  writing-mode: horizontal-tb;\n}\n\nimg{\n  float: inline-start;\n  margin-inline-end: 10px;\n  margin-block-end: 10px;\n}",
+      "pass": true
+    },
+    {
+      "name": "after Reset: HTML editor is back to the original text",
+      "actual": "<div class=\"wrapper\">\n  <div class=\"box logical\">\n    <img src=\"big-star.png\" alt=\"star\">\n    <p>This box uses logical properties. The star image has been floated inline-start, it also has a margin on the inline-end and block-end.</p>\n  </div>\n</div>",
+      "expected": "<div class=\"wrapper\">\n  <div class=\"box logical\">\n    <img src=\"big-star.png\" alt=\"star\">\n    <p>This box uses logical properties. The star image has been floated inline-start, it also has a margin on the inline-end and block-end.</p>\n  </div>\n</div>",
+      "pass": true
+    },
+    {
+      "name": "no unexpected page errors",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    }
+  ],
+  "failures": 0,
+  "passed": true
+}

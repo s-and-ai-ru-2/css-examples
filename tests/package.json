@@ -1,0 +1,1 @@
+{"dependencies":{"playwright":"^1.49.1"},"description":"Playwright browser regression tests for the S&AI course tasks (R56-T046 to R56-T050). Install with: npm install; then: npx playwright install chromium. Run a check from the repository root, e.g. node tests/course/r56-t046.mjs","name":"css-examples-course-tests","private":true,"type":"module","version":"1.0.0"}
