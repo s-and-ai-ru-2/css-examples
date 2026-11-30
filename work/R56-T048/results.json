@@ -1,0 +1,124 @@
+{
+  "task": "R56-T048",
+  "page": "/tools/box-shadow-generator/index.html",
+  "companion": "/tools/box-shadow-generator/text-rendering.html",
+  "command": "node tests/course/r56-t048.mjs",
+  "toolVersions": {
+    "node": "v24.22.1",
+    "playwright": "1.49.1"
+  },
+  "baseline": "Generator has no free-text input; script.js inserts labels/values with textContent (15 uses, innerHTML 0). Added isolated companion text-rendering.html (textContent only) instead of changing unrelated markup. No existing source file changed.",
+  "payload": "<img src=x onerror=\"window.__xssFired=true\">",
+  "checks": [
+    {
+      "name": "generator: #container exists",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "generator: #layer_manager exists",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "generator: #stack_container exists",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "generator: #preview_zone exists",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "generator: 3 layers in #stack_container",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "name": "generator: layer names are element, :before, :after",
+      "actual": "element :before :after",
+      "expected": "element :before :after",
+      "pass": true
+    },
+    {
+      "name": "generator: CSS output is present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "generator script uses textContent",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "generator script never uses innerHTML",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "generator: payload appears as text",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "generator: payload creates no <img>",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "generator: payload executes no handler",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "companion: input exists",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "companion: output exists",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "companion: payload shown literally as text",
+      "actual": "<img src=x onerror=\"window.__xssFired=true\">",
+      "expected": "<img src=x onerror=\"window.__xssFired=true\">",
+      "pass": true
+    },
+    {
+      "name": "companion: payload creates no <img>",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "companion: payload executes no handler",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "no unexpected page errors",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    }
+  ],
+  "failures": 0,
+  "passed": true
+}

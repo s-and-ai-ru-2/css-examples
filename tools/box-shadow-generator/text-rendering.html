@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Text rendering — box-shadow generator companion</title>
+    <style>
+      body {
+        font: 1em / 1.5 Helvetica Neue, Helvetica, Arial, sans-serif;
+        color: #333;
+        max-width: 700px;
+        margin: 20px;
+      }
+      #render-output {
+        border: 1px solid #ccc;
+        padding: 10px;
+        min-height: 2em;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Text rendering companion</h1>
+    <p>
+      This page is an isolated companion to the box-shadow generator. It
+      shows how fixture text is rendered: the text you type is inserted
+      with <code>textContent</code>, so any HTML-like markup in it is
+      shown as plain text — it creates no element and runs no handler.
+    </p>
+    <label for="render-input">Text to render</label>
+    <input id="render-input" type="text" size="60" />
+    <button id="render-button" type="button">Render as text</button>
+    <div id="render-output" aria-live="polite"></div>
+    <script>
+      var input = document.getElementById("render-input");
+      var output = document.getElementById("render-output");
+      document.getElementById("render-button").addEventListener("click", function () {
+        // textContent, never innerHTML: markup stays text.
+        output.textContent = input.value;
+      });
+    </script>
+  </body>
+</html>
