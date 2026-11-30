@@ -1,0 +1,182 @@
+{
+  "task": "R56-T047",
+  "page": "/learn/inspecting/inspecting.html",
+  "command": "node tests/course/r56-t047.mjs",
+  "toolVersions": {
+    "node": "v24.22.1",
+    "playwright": "1.49.1"
+  },
+  "baseline": "Page is static: no animations, no transitions, no focusable controls. Reduced-motion emulation leaves the layout unchanged; focus is not suppressed by the page. No source change.",
+  "checks": [
+    {
+      "name": "default: no animated elements (page is static)",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "default: page has no focusable controls",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "default: .box1 is content-box 400px",
+      "actual": "content-box 400px",
+      "expected": "content-box 400px",
+      "pass": true
+    },
+    {
+      "name": "default: .box2 is border-box 400px",
+      "actual": "border-box 400px",
+      "expected": "border-box 400px",
+      "pass": true
+    },
+    {
+      "name": "default: .special is orange",
+      "actual": "rgb(255, 165, 0)",
+      "expected": "rgb(255, 165, 0)",
+      "pass": true
+    },
+    {
+      "name": "default: main text is visible",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "default: page does not suppress focus outlines",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "default: no unexpected page errors",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @1280px: media query matches",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @1280px: no animated elements",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @1280px: .box1 still content-box 400px",
+      "actual": "content-box 400px",
+      "expected": "content-box 400px",
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @1280px: .box2 still border-box 400px",
+      "actual": "border-box 400px",
+      "expected": "border-box 400px",
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @1280px: main text still visible",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @1280px: content still reachable (scrollable)",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "focus @1280px: Tab lands on the probe control",
+      "actual": "focus-probe",
+      "expected": "focus-probe",
+      "pass": true
+    },
+    {
+      "name": "focus @1280px: outline is not none",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "focus @1280px: outline has width",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @1280px: no unexpected page errors",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @390px: media query matches",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @390px: no animated elements",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @390px: .box1 still content-box 400px",
+      "actual": "content-box 400px",
+      "expected": "content-box 400px",
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @390px: .box2 still border-box 400px",
+      "actual": "border-box 400px",
+      "expected": "border-box 400px",
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @390px: main text still visible",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @390px: content still reachable (scrollable)",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "focus @390px: Tab lands on the probe control",
+      "actual": "focus-probe",
+      "expected": "focus-probe",
+      "pass": true
+    },
+    {
+      "name": "focus @390px: outline is not none",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "focus @390px: outline has width",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-motion @390px: no unexpected page errors",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    }
+  ],
+  "failures": 0,
+  "passed": true
+}
