@@ -5,4 +5,27 @@
 #example-element {
   display: block;
   color: #c13832;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5em;
+  font-style: italic;
+}
+
+@supports (font: italic 1.5em cursive) {
+  #example-element {
+    font: italic 1.5em cursive;
+  }
+}
+
+.feature-status {
+  margin: 0 0 0.75em;
+  padding: 0.5em 0.75em;
+  border-left: 4px solid #b45309;
+  background-color: #fef3c7;
+  color: #78350f;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.9rem;
+}
+
+.feature-status[hidden] {
+  display: none;
 }

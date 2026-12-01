@@ -15,14 +15,22 @@
   <body>
     <div id="editor">
       <input id="reset" class="hidden" type="button" value="Reset" />
-      <textarea id="editor-content">
+      <textarea id="editor-content" aria-label="CSS font example code">
 font: italic 1.5em cursive;
 
 </textarea
       >
     </div>
 
-    <div id="output">
+    <div
+      id="feature-status"
+      class="feature-status"
+      role="status"
+      aria-live="polite"
+      hidden
+    ></div>
+
+    <div id="output" data-feature-supported="true">
       <span id="example-element"
         >London. Michaelmas term lately over, and the Lord Chancellor sitting in
         Lincoln's Inn Hall. Implacable November weather. As much mud in the

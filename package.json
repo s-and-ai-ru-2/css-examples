@@ -1,0 +1,12 @@
+{
+  "name": "css-examples-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Playwright regression tests for MDN css-examples coursework",
+  "scripts": {
+    "test:t025": "node tests/course/r56-t025.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
