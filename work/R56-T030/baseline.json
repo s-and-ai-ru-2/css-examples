@@ -1,0 +1,166 @@
+{
+  "baseUrl": "http://127.0.0.1:51276",
+  "run1": {
+    "label": "context-1",
+    "requests": [
+      "http://127.0.0.1:51276/grid/subgrid/gap.html",
+      "http://127.0.0.1:51276/grid/styles.css",
+      "http://127.0.0.1:51276/grid/playable.js"
+    ],
+    "external": [],
+    "pageErrors": [],
+    "consoleErrors": [],
+    "badResponses": [],
+    "initial": {
+      "sectionHtml": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+      "sectionText": "",
+      "resetValue": "Reset",
+      "cssValue": ".grid {\n  display: grid;\n  grid-template-columns: repeat(9, 1fr);\n  grid-template-rows: repeat(4, minmax(100px, auto));\n  gap: 20px;\n}\n\n.item {\n  display: grid;\n  grid-column: 2 / 7;\n  grid-row: 2 / 4;\n  grid-template-columns: subgrid;\n  grid-template-rows: subgrid;\n  row-gap: 0;\n}\n\n.subitem {\n  grid-column: 3 / 6;\n  grid-row: 1 / 3;\n}\n\n.subitem2 {\n  background-color: rgb(0 0 0 / .5);\n  grid-column: 2;\n  grid-row: 1;\n}",
+      "htmlValue": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+      "grid": {
+        "display": "grid",
+        "gridTemplateColumns": "56.6562px 56.6719px 56.6719px 56.6562px 56.6562px 56.6562px 56.6562px 56.6562px 56.6562px",
+        "gridTemplateRows": "100px 100px 100px 100px",
+        "rowGap": "20px",
+        "columnGap": "20px",
+        "box": {
+          "x": 11,
+          "y": 11,
+          "width": 674,
+          "height": 464
+        }
+      },
+      "item": {
+        "display": "grid",
+        "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+        "gridTemplateRows": "subgrid [] [] []",
+        "box": {
+          "x": 89.66,
+          "y": 133,
+          "width": 363.34,
+          "height": 220
+        }
+      },
+      "subitemCount": 2
+    },
+    "edited": {
+      "outlineColor": "rgb(255, 0, 255)",
+      "outlineWidth": "3px"
+    },
+    "afterReset": {
+      "sectionHtml": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+      "sectionText": "",
+      "resetValue": "Reset",
+      "cssValue": ".grid {\n  display: grid;\n  grid-template-columns: repeat(9, 1fr);\n  grid-template-rows: repeat(4, minmax(100px, auto));\n  gap: 20px;\n}\n\n.item {\n  display: grid;\n  grid-column: 2 / 7;\n  grid-row: 2 / 4;\n  grid-template-columns: subgrid;\n  grid-template-rows: subgrid;\n  row-gap: 0;\n}\n\n.subitem {\n  grid-column: 3 / 6;\n  grid-row: 1 / 3;\n}\n\n.subitem2 {\n  background-color: rgb(0 0 0 / .5);\n  grid-column: 2;\n  grid-row: 1;\n}",
+      "htmlValue": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+      "grid": {
+        "display": "grid",
+        "gridTemplateColumns": "56.6562px 56.6719px 56.6719px 56.6562px 56.6562px 56.6562px 56.6562px 56.6562px 56.6562px",
+        "gridTemplateRows": "100px 100px 100px 100px",
+        "rowGap": "20px",
+        "columnGap": "20px",
+        "box": {
+          "x": 11,
+          "y": 11,
+          "width": 674,
+          "height": 464
+        }
+      },
+      "item": {
+        "display": "grid",
+        "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+        "gridTemplateRows": "subgrid [] [] []",
+        "box": {
+          "x": 89.66,
+          "y": 133,
+          "width": 363.34,
+          "height": 220
+        }
+      },
+      "subitemCount": 2
+    },
+    "resetRestoresInitial": true
+  },
+  "run2": {
+    "label": "context-2",
+    "requests": [
+      "http://127.0.0.1:51276/grid/subgrid/gap.html",
+      "http://127.0.0.1:51276/grid/styles.css",
+      "http://127.0.0.1:51276/grid/playable.js"
+    ],
+    "external": [],
+    "pageErrors": [],
+    "consoleErrors": [],
+    "badResponses": [],
+    "initial": {
+      "sectionHtml": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+      "sectionText": "",
+      "resetValue": "Reset",
+      "cssValue": ".grid {\n  display: grid;\n  grid-template-columns: repeat(9, 1fr);\n  grid-template-rows: repeat(4, minmax(100px, auto));\n  gap: 20px;\n}\n\n.item {\n  display: grid;\n  grid-column: 2 / 7;\n  grid-row: 2 / 4;\n  grid-template-columns: subgrid;\n  grid-template-rows: subgrid;\n  row-gap: 0;\n}\n\n.subitem {\n  grid-column: 3 / 6;\n  grid-row: 1 / 3;\n}\n\n.subitem2 {\n  background-color: rgb(0 0 0 / .5);\n  grid-column: 2;\n  grid-row: 1;\n}",
+      "htmlValue": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+      "grid": {
+        "display": "grid",
+        "gridTemplateColumns": "56.6562px 56.6719px 56.6719px 56.6562px 56.6562px 56.6562px 56.6562px 56.6562px 56.6562px",
+        "gridTemplateRows": "100px 100px 100px 100px",
+        "rowGap": "20px",
+        "columnGap": "20px",
+        "box": {
+          "x": 11,
+          "y": 11,
+          "width": 674,
+          "height": 464
+        }
+      },
+      "item": {
+        "display": "grid",
+        "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+        "gridTemplateRows": "subgrid [] [] []",
+        "box": {
+          "x": 89.66,
+          "y": 133,
+          "width": 363.34,
+          "height": 220
+        }
+      },
+      "subitemCount": 2
+    },
+    "edited": {
+      "outlineColor": "rgb(255, 0, 255)",
+      "outlineWidth": "3px"
+    },
+    "afterReset": {
+      "sectionHtml": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+      "sectionText": "",
+      "resetValue": "Reset",
+      "cssValue": ".grid {\n  display: grid;\n  grid-template-columns: repeat(9, 1fr);\n  grid-template-rows: repeat(4, minmax(100px, auto));\n  gap: 20px;\n}\n\n.item {\n  display: grid;\n  grid-column: 2 / 7;\n  grid-row: 2 / 4;\n  grid-template-columns: subgrid;\n  grid-template-rows: subgrid;\n  row-gap: 0;\n}\n\n.subitem {\n  grid-column: 3 / 6;\n  grid-row: 1 / 3;\n}\n\n.subitem2 {\n  background-color: rgb(0 0 0 / .5);\n  grid-column: 2;\n  grid-row: 1;\n}",
+      "htmlValue": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+      "grid": {
+        "display": "grid",
+        "gridTemplateColumns": "56.6562px 56.6719px 56.6719px 56.6562px 56.6562px 56.6562px 56.6562px 56.6562px 56.6562px",
+        "gridTemplateRows": "100px 100px 100px 100px",
+        "rowGap": "20px",
+        "columnGap": "20px",
+        "box": {
+          "x": 11,
+          "y": 11,
+          "width": 674,
+          "height": 464
+        }
+      },
+      "item": {
+        "display": "grid",
+        "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+        "gridTemplateRows": "subgrid [] [] []",
+        "box": {
+          "x": 89.66,
+          "y": 133,
+          "width": 363.34,
+          "height": 220
+        }
+      },
+      "subitemCount": 2
+    },
+    "resetRestoresInitial": true
+  },
+  "deterministic": false
+}
