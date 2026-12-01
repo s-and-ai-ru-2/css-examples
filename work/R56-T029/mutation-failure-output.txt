@@ -1,0 +1,23 @@
+static server ready: http://127.0.0.1:62823/work/R56-T029/mutated-grid1.html
+AssertionError [ERR_ASSERTION]: #reset should restore the CSS textarea to its original value
++ actual - expected
+
++ '.grid {\n' +
++   '  display: grid;\n' +
++   '  grid-template-columns: 1fr 1fr 1fr;\n' +
++   '  gap: 20px;\n' +
++   '}'
+- '.grid {\n\n}\n'
+
+    at run (file:///Users/g.g.vivek/Development/s&ai_project/css-examples/tests/course/r56-t029.mjs:195:12) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '.grid {\n' +
+    '  display: grid;\n' +
+    '  grid-template-columns: 1fr 1fr 1fr;\n' +
+    '  gap: 20px;\n' +
+    '}',
+  expected: '.grid {\n\n}\n',
+  operator: 'strictEqual',
+  diff: 'simple'
+}

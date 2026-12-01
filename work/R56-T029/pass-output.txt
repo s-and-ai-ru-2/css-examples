@@ -1,0 +1,2 @@
+static server ready: http://127.0.0.1:62855/learn/tasks/grid/grid1.html
+R56-T029: all checks passed

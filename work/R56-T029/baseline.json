@@ -1,0 +1,126 @@
+{
+  "status": 200,
+  "title": "Grid: task 1",
+  "resetCount": 1,
+  "resetVisible": true,
+  "cssValue": ".grid {\n\n}\n",
+  "htmlValue": "<div class=\"grid\">\n  <div>One</div>\n  <div>Two</div>\n  <div>Three</div>\n  <div>Four</div>\n</div>",
+  "baselineGeometry": {
+    "display": "block",
+    "gridTemplateColumns": "none",
+    "gap": "normal",
+    "rowGap": "normal",
+    "columnGap": "normal",
+    "gridWidth": 700,
+    "items": [
+      {
+        "text": "One",
+        "x": 11,
+        "y": 11,
+        "w": 700,
+        "h": 51.984375
+      },
+      {
+        "text": "Two",
+        "x": 11,
+        "y": 62.984375,
+        "w": 700,
+        "h": 51.984375
+      },
+      {
+        "text": "Three",
+        "x": 11,
+        "y": 114.96875,
+        "w": 700,
+        "h": 51.984375
+      },
+      {
+        "text": "Four",
+        "x": 11,
+        "y": 166.953125,
+        "w": 700,
+        "h": 51.984375
+      }
+    ]
+  },
+  "modifiedGeometry": {
+    "display": "grid",
+    "gridTemplateColumns": "220px 220px 220px",
+    "gap": "20px",
+    "rowGap": "20px",
+    "columnGap": "20px",
+    "gridWidth": 700,
+    "items": [
+      {
+        "text": "One",
+        "x": 11,
+        "y": 11,
+        "w": 220,
+        "h": 51.984375
+      },
+      {
+        "text": "Two",
+        "x": 251,
+        "y": 11,
+        "w": 220,
+        "h": 51.984375
+      },
+      {
+        "text": "Three",
+        "x": 491,
+        "y": 11,
+        "w": 220,
+        "h": 51.984375
+      },
+      {
+        "text": "Four",
+        "x": 11,
+        "y": 82.984375,
+        "w": 220,
+        "h": 51.984375
+      }
+    ]
+  },
+  "afterResetCssValue": ".grid {\n\n}\n",
+  "afterResetHtmlValue": "<div class=\"grid\">\n  <div>One</div>\n  <div>Two</div>\n  <div>Three</div>\n  <div>Four</div>\n</div>",
+  "afterResetGeometry": {
+    "display": "block",
+    "gridTemplateColumns": "none",
+    "gap": "normal",
+    "rowGap": "normal",
+    "columnGap": "normal",
+    "gridWidth": 700,
+    "items": [
+      {
+        "text": "One",
+        "x": 11,
+        "y": 11,
+        "w": 700,
+        "h": 51.984375
+      },
+      {
+        "text": "Two",
+        "x": 11,
+        "y": 62.984375,
+        "w": 700,
+        "h": 51.984375
+      },
+      {
+        "text": "Three",
+        "x": 11,
+        "y": 114.96875,
+        "w": 700,
+        "h": 51.984375
+      },
+      {
+        "text": "Four",
+        "x": 11,
+        "y": 166.953125,
+        "w": 700,
+        "h": 51.984375
+      }
+    ]
+  },
+  "consoleMessages": [],
+  "pageErrors": []
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+
+<!--
+  TEMPORARY MUTATION FIXTURE for R56-T029 — NOT part of the course material.
+
+  This is a copy of learn/tasks/grid/grid1.html with exactly one behaviour
+  broken: the #reset click listener is missing, so clicking Reset no longer
+  restores the editor text or the baseline grid geometry.
+
+  Asset references are absolute (/learn/tasks/...) so the page still loads
+  cleanly and the regression check fails for the intended behavioural
+  reason rather than because of a missing resource.
+
+  Used by: TEST_TARGET_PATH=/work/R56-T029/mutated-grid1.html \
+             node tests/course/r56-t029.mjs
+-->
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <title>Grid: task 1</title>
+
+    <link rel="stylesheet" href="/learn/tasks/styles.css" />
+
+    <style>
+      .grid > * {
+        background-color: #4d7298;
+        border: 2px solid #77a6b6;
+        border-radius: 0.5em;
+        color: #fff;
+        padding: 0.5em;
+      }
+    </style>
+
+    <style class="editable">
+      .grid {
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="preview">
+      <div class="grid">
+        <div>One</div>
+        <div>Two</div>
+        <div>Three</div>
+        <div>Four</div>
+      </div>
+    </section>
+
+    <textarea class="playable playable-css" style="min-height: 120px">
+.grid {
+
+}
+</textarea
+    >
+
+    <textarea class="playable playable-html">
+<div class="grid">
+  <div>One</div>
+  <div>Two</div>
+  <div>Three</div>
+  <div>Four</div>
+</div></textarea
+    >
+
+    <div class="playable-buttons">
+      <input id="reset" type="button" value="Reset" />
+    </div>
+  </body>
+  <script>
+    var section = document.querySelector("section");
+    var editable = document.querySelector(".editable");
+    var textareaHTML = document.querySelector(".playable-html");
+    var textareaCSS = document.querySelector(".playable-css");
+    var reset = document.getElementById("reset");
+
+    function fillCode() {
+      editable.innerHTML = textareaCSS.value;
+      section.innerHTML = textareaHTML.value;
+    }
+
+    // MUTATION: the #reset click listener is intentionally missing, so Reset
+    // no longer restores the original editor text or grid geometry.
+    textareaHTML.addEventListener("input", fillCode);
+    textareaCSS.addEventListener("input", fillCode);
+    window.addEventListener("load", fillCode);
+  </script>
+</html>
