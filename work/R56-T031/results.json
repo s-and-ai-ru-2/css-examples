@@ -1,0 +1,75 @@
+{
+  "taskId": "R56-T031",
+  "page": "/editable-samples-2/pages/font/index.html",
+  "toolVersions": {
+    "node": "v24.18.0",
+    "chromium": "159.0.8154.6"
+  },
+  "results": [
+    {
+      "check": "anchors_and_tabindex",
+      "expected": "all anchors present, 0 positive tabindex",
+      "actual": {
+        "choiceList": true,
+        "output": true,
+        "element": true,
+        "positiveTabindexCount": 0
+      },
+      "passed": true
+    },
+    {
+      "check": "tab_traversal",
+      "expected": "reaches example choices",
+      "actual": [
+        {
+          "tag": "INPUT",
+          "className": "reset",
+          "hasFocusStyle": true
+        },
+        {
+          "tag": "BODY",
+          "className": "",
+          "hasFocusStyle": false
+        },
+        {
+          "tag": "CODE",
+          "className": " language-css",
+          "hasFocusStyle": true
+        },
+        {
+          "tag": "INPUT",
+          "className": "reset",
+          "hasFocusStyle": true
+        },
+        {
+          "tag": "BODY",
+          "className": "",
+          "hasFocusStyle": false
+        },
+        {
+          "tag": "CODE",
+          "className": " language-css",
+          "hasFocusStyle": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "check": "choice_activation_effect",
+      "expected": "fontStyle changes from normal to italic",
+      "actual": {
+        "initialStyle": {
+          "fontSize": "19.2px",
+          "fontStyle": "normal",
+          "fontFamily": "\"Open Sans\", sans-serif"
+        },
+        "updatedStyle": {
+          "fontSize": "32px",
+          "fontStyle": "italic",
+          "fontFamily": "\"Open Sans\", serif"
+        }
+      },
+      "passed": true
+    }
+  ]
+}
