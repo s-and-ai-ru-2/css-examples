@@ -1,0 +1,38 @@
+{
+  "taskId": "R56-T033",
+  "page": "/box-alignment/overview/grid-gap.html",
+  "toolVersions": {
+    "node": "v24.18.0",
+    "chromium": "159.0.8154.6"
+  },
+  "results": [
+    {
+      "check": "baseline_grid",
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    {
+      "check": "empty_code_fixture",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "check": "missing_asset_fallback",
+      "expected": "naturalWidth=0 with readable alt",
+      "actual": {
+        "exists": true,
+        "naturalWidth": 0,
+        "alt": "Grid item fallback"
+      },
+      "passed": true
+    },
+    {
+      "check": "reset_restores_grid",
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    }
+  ]
+}
