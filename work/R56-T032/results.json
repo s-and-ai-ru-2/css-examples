@@ -1,0 +1,56 @@
+{
+  "taskId": "R56-T032",
+  "page": "/learn/rwd/type-vw.html",
+  "toolVersions": {
+    "node": "v24.18.0",
+    "chromium": "159.0.8154.6"
+  },
+  "results": [
+    {
+      "check": "viewport_360x800",
+      "expected": "no horizontal overflow, stacked columns",
+      "actual": {
+        "innerWidth": 360,
+        "scrollWidth": 360,
+        "overflowX": false,
+        "h1FontSizePx": 34.8,
+        "col1Rect": {
+          "x": 20,
+          "y": 38.390625,
+          "width": 320,
+          "height": 125.1875
+        },
+        "col2Rect": {
+          "x": 20,
+          "y": 182.765625,
+          "width": 320,
+          "height": 437.1875
+        }
+      },
+      "passed": true
+    },
+    {
+      "check": "viewport_1280x800",
+      "expected": "no horizontal overflow, 2-column grid, larger h1",
+      "actual": {
+        "innerWidth": 1280,
+        "scrollWidth": 1280,
+        "overflowX": false,
+        "h1FontSizePx": 62.4,
+        "col1Rect": {
+          "x": 160,
+          "y": 38.390625,
+          "width": 304,
+          "height": 255.5625
+        },
+        "col2Rect": {
+          "x": 512,
+          "y": 38.390625,
+          "width": 608,
+          "height": 255.5625
+        }
+      },
+      "passed": true
+    }
+  ]
+}
