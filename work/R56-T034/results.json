@@ -1,0 +1,32 @@
+{
+  "taskId": "R56-T034",
+  "page": "/learn/cascade/all.html",
+  "toolVersions": {
+    "node": "v24.18.0",
+    "chromium": "159.0.8154.6"
+  },
+  "results": [
+    {
+      "check": "first_reset_cycle",
+      "expected": "2 blockquotes, 1 reset, orange vs unset",
+      "actual": {
+        "blockquoteCount": 2,
+        "resetButtonCount": 1,
+        "firstBg": "rgb(255, 165, 0)",
+        "secondBg": "rgba(0, 0, 0, 0)"
+      },
+      "passed": true
+    },
+    {
+      "check": "second_reset_cycle_idempotent",
+      "expected": "identical to first reset",
+      "actual": {
+        "blockquoteCount": 2,
+        "resetButtonCount": 1,
+        "firstBg": "rgb(255, 165, 0)",
+        "secondBg": "rgba(0, 0, 0, 0)"
+      },
+      "passed": true
+    }
+  ]
+}
