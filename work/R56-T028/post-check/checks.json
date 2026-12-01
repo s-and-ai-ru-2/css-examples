@@ -1,0 +1,145 @@
+{
+  "capturedAt": "2026-12-01T08:56:25.512Z",
+  "page": "/learn/box-model/block.html",
+  "checks": {
+    "status": 200,
+    "title": "Box Model: Block",
+    "resetCount": 1,
+    "originalState": {
+      "sectionHtml": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "cssValue": "p,\nul {\n  border: 2px solid rebeccapurple;\n  padding: .5em;\n}\n\n.block,\nli {\n  border: 2px solid blue;\n  padding: .5em;\n}\n\nul {\n  display: flex;\n  list-style: none;\n}\n\n.block {\n  display: block;\n}",
+      "htmlValue": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "paragraphCount": 2,
+      "listItemCount": 3,
+      "resetVisible": true,
+      "editorHeading": "Interactive editor"
+    },
+    "blockDisplay": "block",
+    "listDisplay": "flex",
+    "desktopMotion": {
+      "animated": [],
+      "keyframes": [],
+      "waapi": []
+    },
+    "afterCssEditBorder": "rgb(0, 128, 0)",
+    "afterHtmlEditSection": "<p>edited fixture</p>",
+    "afterReset": {
+      "sectionHtml": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "cssValue": "p,\nul {\n  border: 2px solid rebeccapurple;\n  padding: .5em;\n}\n\n.block,\nli {\n  border: 2px solid blue;\n  padding: .5em;\n}\n\nul {\n  display: flex;\n  list-style: none;\n}\n\n.block {\n  display: block;\n}",
+      "htmlValue": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "paragraphCount": 2,
+      "listItemCount": 3,
+      "resetVisible": true,
+      "editorHeading": "Interactive editor"
+    },
+    "afterResetBorder": "rgb(0, 0, 255)",
+    "desktopFocus": [
+      {
+        "tag": "textarea",
+        "id": null,
+        "cls": "playable playable-css",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "outlineColor": "rgb(0, 95, 204)",
+        "boxShadow": "none",
+        "focusVisible": true,
+        "visible": true
+      },
+      {
+        "tag": "textarea",
+        "id": null,
+        "cls": "playable playable-html",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "outlineColor": "rgb(0, 95, 204)",
+        "boxShadow": "none",
+        "focusVisible": true,
+        "visible": true
+      },
+      {
+        "tag": "input",
+        "id": "reset",
+        "cls": "",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "outlineColor": "rgb(0, 95, 204)",
+        "boxShadow": "none",
+        "focusVisible": true,
+        "visible": true
+      }
+    ],
+    "narrowState": {
+      "sectionHtml": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "cssValue": "p,\nul {\n  border: 2px solid rebeccapurple;\n  padding: .5em;\n}\n\n.block,\nli {\n  border: 2px solid blue;\n  padding: .5em;\n}\n\nul {\n  display: flex;\n  list-style: none;\n}\n\n.block {\n  display: block;\n}",
+      "htmlValue": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "paragraphCount": 2,
+      "listItemCount": 3,
+      "resetVisible": true,
+      "editorHeading": "Interactive editor"
+    },
+    "narrowFocus": [
+      {
+        "tag": "textarea",
+        "id": null,
+        "cls": "playable playable-css",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "outlineColor": "rgb(0, 95, 204)",
+        "boxShadow": "none",
+        "focusVisible": true,
+        "visible": true
+      },
+      {
+        "tag": "textarea",
+        "id": null,
+        "cls": "playable playable-html",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "outlineColor": "rgb(0, 95, 204)",
+        "boxShadow": "none",
+        "focusVisible": true,
+        "visible": true
+      },
+      {
+        "tag": "input",
+        "id": "reset",
+        "cls": "",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "outlineColor": "rgb(0, 95, 204)",
+        "boxShadow": "none",
+        "focusVisible": true,
+        "visible": true
+      }
+    ],
+    "reducedMediaMatches": true,
+    "reducedMotion": {
+      "animated": [],
+      "keyframes": [],
+      "waapi": []
+    },
+    "reducedState": {
+      "sectionHtml": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "cssValue": "p,\nul {\n  border: 2px solid rebeccapurple;\n  padding: .5em;\n}\n\n.block,\nli {\n  border: 2px solid blue;\n  padding: .5em;\n}\n\nul {\n  display: flex;\n  list-style: none;\n}\n\n.block {\n  display: block;\n}",
+      "htmlValue": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "paragraphCount": 2,
+      "listItemCount": 3,
+      "resetVisible": true,
+      "editorHeading": "Interactive editor"
+    },
+    "reducedAfterCssEditBorder": "rgb(0, 128, 0)",
+    "reducedAfterReset": {
+      "sectionHtml": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "cssValue": "p,\nul {\n  border: 2px solid rebeccapurple;\n  padding: .5em;\n}\n\n.block,\nli {\n  border: 2px solid blue;\n  padding: .5em;\n}\n\nul {\n  display: flex;\n  list-style: none;\n}\n\n.block {\n  display: block;\n}",
+      "htmlValue": "<p>I am a paragraph. A short one.</p>\n<ul>\n  <li>Item One</li>\n  <li>Item Two</li>\n  <li>Item Three</li>\n</ul>\n<p>I am another paragraph. Some of the <span class=\"block\">words</span> have been wrapped in a <span>span element</span>.</p>",
+      "paragraphCount": 2,
+      "listItemCount": 3,
+      "resetVisible": true,
+      "editorHeading": "Interactive editor"
+    },
+    "pageErrors": [],
+    "consoleErrorCount": 0
+  },
+  "consoleMessages": [],
+  "pageErrors": []
+}

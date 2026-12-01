@@ -1,0 +1,13 @@
+{
+  "name": "css-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MDN CSS examples (s-and-ai-ru-2 fork)",
+  "license": "CC0-1.0",
+  "scripts": {
+    "test:r56-t028": "node tests/course/r56-t028.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
