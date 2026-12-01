@@ -1,0 +1,24 @@
+{
+  "capturedAt": "2026-12-01T06:49:15.858Z",
+  "checks": {
+    "url": "http://127.0.0.1:63996/display/multi-keyword/span-flex.html",
+    "status": 200,
+    "title": "Multi-Keyword Values of Display: a span as a flex container",
+    "codeCount": 1,
+    "resetCount": 1,
+    "codeValue": "<span class=\"flex\">\n  Some text <em>emphasized text</em>\n</span>",
+    "cssValue": ".flex {\n  border: 5px solid #ccc;\n  display: flex;\n  justify-content: space-between;\n}",
+    "sectionHtml": "<span class=\"flex\">\n  Some text <em>emphasized text</em>\n</span>",
+    "spanDisplay": "flex",
+    "spanJustify": "space-between",
+    "afterEditCodeSectionHtml": "<span class=\"flex\">edited <em>content</em></span>",
+    "afterEditCssSpanJustify": "center",
+    "afterResetCodeValue": "<span class=\"flex\">\n  Some text <em>emphasized text</em>\n</span>",
+    "afterResetCssValue": ".flex {\n  border: 5px solid #ccc;\n  display: flex;\n  justify-content: space-between;\n}",
+    "afterResetSectionHtml": "<span class=\"flex\">\n  Some text <em>emphasized text</em>\n</span>",
+    "afterResetSpanDisplay": "flex",
+    "afterResetSpanJustify": "space-between"
+  },
+  "consoleMessages": [],
+  "pageErrors": []
+}
