@@ -1,0 +1,49 @@
+{
+  "taskId": "R56-T035",
+  "page": "/flexbox/ratios/flex-grow.html",
+  "toolVersions": {
+    "node": "v24.18.0",
+    "chromium": "159.0.8154.6"
+  },
+  "results": [
+    {
+      "check": "deterministic_equal_flex_grow",
+      "expected": "3 equal-width items (~166.7px)",
+      "actual": [
+        {
+          "width": 166.65625,
+          "flexGrow": "1"
+        },
+        {
+          "width": 166.671875,
+          "flexGrow": "1"
+        },
+        {
+          "width": 166.671875,
+          "flexGrow": "1"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "check": "flex_grow_2_ratio",
+      "expected": "item[0] > 1.5 * item[1]",
+      "actual": [
+        248,
+        126,
+        126
+      ],
+      "passed": true
+    },
+    {
+      "check": "reset_restores_deterministic_widths",
+      "expected": "diff < 2px",
+      "actual": [
+        166.65625,
+        166.671875,
+        166.671875
+      ],
+      "passed": true
+    }
+  ]
+}
