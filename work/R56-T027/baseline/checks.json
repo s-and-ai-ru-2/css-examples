@@ -1,0 +1,26 @@
+{
+  "capturedAt": "2026-12-01T07:18:14.467Z",
+  "checks": {
+    "status": 200,
+    "title": "Subgrid: gap inherited",
+    "gridItemCount": 1,
+    "itemDisplay": "grid",
+    "itemCols": "subgrid [] [] [] [] [] []",
+    "resetCount": 1,
+    "outlineAfterCssEdit": "rgb(255, 0, 255) / 3px",
+    "xssFiredAfterHtmlEdit": true,
+    "sectionHtmlAfterPayload": "<img src=\"x\" onerror=\"window.__xssFired = true\">",
+    "gridItemCountAfterPayload": 0,
+    "sectionHtmlAfterReset": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+    "gridItemCountAfterReset": 1,
+    "outlineAfterReset": "rgb(51, 51, 51) / 3px",
+    "xssStillFiredAfterReset": true
+  },
+  "consoleMessages": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "pageErrors": []
+}

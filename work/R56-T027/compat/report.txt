@@ -1,0 +1,33 @@
+R56-T027 compatibility report: grid/playable.js allowlist fix
+==============================================================
+
+Method
+------
+For each of the 16 pages that load ../playable.js (grid/playable.js), a
+fresh Playwright Chromium context loaded the page, waited for `load`
+(the harness re-renders the fixture then), and captured:
+
+  - the rendered preview section's outerHTML  -> <page>.html
+  - status, textarea values, computed styles  -> summary.json
+  - console errors / pageerrors               -> summary.json
+
+pre-fix/ captures were taken with the original innerHTML harness;
+post-fix/ captures were taken after replacing the sink with inert
+DOMParser parsing + allowlist rebuilding.
+
+Result
+------
+  $ diff -r work/R56-T027/compat/pre-fix work/R56-T027/compat/post-fix
+  (no output — byte-identical)
+
+  IDENTICAL: all 16 pages render byte-identical output, with 0 console
+  errors and 0 pageerrors in both phases.
+
+Pages covered
+-------------
+  subgrid: adding-line-names, line-names, columns, both, gap, rows,
+           implicit, no-implicit
+  masonry: justify-tracks, positioned, masonry-auto-flow, block-axis,
+           align-tracks, inline-axis, spanners
+  docs:    autoplacement (includes <img src="portrait.jpg"> fixtures —
+           the allowlist keeps img/src/alt so these still render)

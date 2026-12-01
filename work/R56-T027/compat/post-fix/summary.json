@@ -1,0 +1,204 @@
+{
+  "adding-line-names": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "grid",
+      "gridTemplateColumns": "subgrid [sub-a] [sub-b] [sub-c] [sub-d] [sub-e] [sub-f]",
+      "gridTemplateRows": "subgrid [] [] []",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+    "consoleErrors": []
+  },
+  "line-names": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n  </div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "grid",
+      "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+      "gridTemplateRows": "subgrid [] [] []",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n  </div>\n</div>",
+    "consoleErrors": []
+  },
+  "columns": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n  </div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "grid",
+      "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+      "gridTemplateRows": "80px 80px 80px",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n  </div>\n</div>",
+    "consoleErrors": []
+  },
+  "both": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n  </div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "grid",
+      "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+      "gridTemplateRows": "subgrid [] [] []",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n  </div>\n</div>",
+    "consoleErrors": []
+  },
+  "gap": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "grid",
+      "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+      "gridTemplateRows": "subgrid [] [] []",
+      "gap": "0px normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n    <div class=\"subitem2\"></div>\n  </div>\n</div>",
+    "consoleErrors": []
+  },
+  "rows": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n  </div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "grid",
+      "gridTemplateColumns": "122.734px 122.734px 122.734px",
+      "gridTemplateRows": "subgrid [] [] []",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\"></div>\n  </div>\n</div>",
+    "consoleErrors": []
+  },
+  "implicit": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\">1</div>\n    <div class=\"subitem\">2</div>\n    <div class=\"subitem\">3</div>\n    <div class=\"subitem\">4</div>\n    <div class=\"subitem\">5</div>\n    <div class=\"subitem\">6</div>\n    <div class=\"subitem\">7</div>\n    <div class=\"subitem\">8</div>\n    <div class=\"subitem\">9</div>\n    <div class=\"subitem\">10</div>\n    <div class=\"subitem\">11</div>\n    <div class=\"subitem\">12</div>\n  </div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "grid",
+      "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+      "gridTemplateRows": "100px 100px 100px",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\">1</div>\n    <div class=\"subitem\">2</div>\n    <div class=\"subitem\">3</div>\n    <div class=\"subitem\">4</div>\n    <div class=\"subitem\">5</div>\n    <div class=\"subitem\">6</div>\n    <div class=\"subitem\">7</div>\n    <div class=\"subitem\">8</div>\n    <div class=\"subitem\">9</div>\n    <div class=\"subitem\">10</div>\n    <div class=\"subitem\">11</div>\n    <div class=\"subitem\">12</div>\n  </div>\n</div>",
+    "consoleErrors": []
+  },
+  "no-implicit": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\">1</div>\n    <div class=\"subitem\">2</div>\n    <div class=\"subitem\">3</div>\n    <div class=\"subitem\">4</div>\n    <div class=\"subitem\">5</div>\n    <div class=\"subitem\">6</div>\n    <div class=\"subitem\">7</div>\n    <div class=\"subitem\">8</div>\n    <div class=\"subitem\">9</div>\n    <div class=\"subitem\">10</div>\n    <div class=\"subitem\">11</div>\n    <div class=\"subitem\">12</div>\n  </div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "grid",
+      "gridTemplateColumns": "subgrid [] [] [] [] [] []",
+      "gridTemplateRows": "subgrid [] [] []",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\">\n    <div class=\"subitem\">1</div>\n    <div class=\"subitem\">2</div>\n    <div class=\"subitem\">3</div>\n    <div class=\"subitem\">4</div>\n    <div class=\"subitem\">5</div>\n    <div class=\"subitem\">6</div>\n    <div class=\"subitem\">7</div>\n    <div class=\"subitem\">8</div>\n    <div class=\"subitem\">9</div>\n    <div class=\"subitem\">10</div>\n    <div class=\"subitem\">11</div>\n    <div class=\"subitem\">12</div>\n  </div>\n</div>",
+    "consoleErrors": []
+  },
+  "justify-tracks": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\" style=\"inline-size: 2em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3em;\"></div>\n  <div class=\"item\" style=\"inline-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"inline-size: 4em;\"></div>\n  <div class=\"item\" style=\"inline-size: 2.2em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3em;\"></div>\n  <div class=\"item\" style=\"inline-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"inline-size: 1em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"inline-size: 2.8em;\"></div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "block",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\" style=\"inline-size: 2em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3em;\"></div>\n  <div class=\"item\" style=\"inline-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"inline-size: 4em;\"></div>\n  <div class=\"item\" style=\"inline-size: 2.2em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3em;\"></div>\n  <div class=\"item\" style=\"inline-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"inline-size: 1em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"inline-size: 2.8em;\"></div>\n</div>",
+    "consoleErrors": []
+  },
+  "positioned": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item positioned\" style=\"block-size: 3.2em;\">positioned.</div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "block",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item positioned\" style=\"block-size: 3.2em;\">positioned.</div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div>",
+    "consoleErrors": []
+  },
+  "masonry-auto-flow": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item positioned\" style=\"block-size: 3.2em;\">positioned.</div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "block",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item positioned\" style=\"block-size: 3.2em;\">positioned.</div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div>",
+    "consoleErrors": []
+  },
+  "block-axis": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "block",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div>",
+    "consoleErrors": []
+  },
+  "align-tracks": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "block",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div>",
+    "consoleErrors": []
+  },
+  "inline-axis": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\" style=\"inline-size: 2em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3em;\"></div>\n  <div class=\"item\" style=\"inline-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"inline-size: 4em;\"></div>\n  <div class=\"item\" style=\"inline-size: 2.2em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3em;\"></div>\n  <div class=\"item\" style=\"inline-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"inline-size: 1em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"inline-size: 2.8em;\"></div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "block",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\" style=\"inline-size: 2em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3em;\"></div>\n  <div class=\"item\" style=\"inline-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"inline-size: 4em;\"></div>\n  <div class=\"item\" style=\"inline-size: 2.2em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3em;\"></div>\n  <div class=\"item\" style=\"inline-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"inline-size: 1em;\"></div>\n  <div class=\"item\" style=\"inline-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"inline-size: 2.8em;\"></div>\n</div>",
+    "consoleErrors": []
+  },
+  "spanners": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em; grid-column-end: span 2;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.2em; grid-column-end: span 2\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div></section>",
+    "probe": {
+      "tag": "div",
+      "display": "block",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal"
+    },
+    "htmlTextarea": "<div class=\"grid\">\n  <div class=\"item\" style=\"block-size: 2em;\"></div>\n  <div class=\"item\" style=\"block-size: 3em; grid-column-end: span 2;\"></div>\n  <div class=\"item\" style=\"block-size: 1.6em;\"></div>\n  <div class=\"item\" style=\"block-size: 4em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.2em; grid-column-end: span 2\"></div>\n  <div class=\"item\" style=\"block-size: 3em;\"></div>\n  <div class=\"item\" style=\"block-size: 4.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 1em;\"></div>\n  <div class=\"item\" style=\"block-size: 3.5em;\"></div>\n  <div class=\"item\" style=\"block-size: 2.8em;\"></div>\n</div>",
+    "consoleErrors": []
+  },
+  "autoplacement": {
+    "status": 200,
+    "sectionHtml": "<section class=\"preview\"><ul class=\"wrapper\">\n  <li><img src=\"portrait.jpg\" alt=\"placeholder\"></li>\n  <li class=\"landscape\"><img src=\"landscape.jpg\" alt=\"placeholder\"></li>\n  <li class=\"landscape\"><img src=\"landscape.jpg\" alt=\"placeholder\"></li>\n  <li class=\"landscape\"><img src=\"landscape.jpg\" alt=\"placeholder\"></li>\n  <li class=\"landscape\"><img src=\"landscape.jpg\" alt=\"placeholder\"></li>\n  <li><img src=\"portrait.jpg\" alt=\"placeholder\"></li>\n  <li><img src=\"portrait.jpg\" alt=\"placeholder\"></li>\n  <li><img src=\"portrait.jpg\" alt=\"placeholder\"></li>\n</ul></section>",
+    "probe": null,
+    "htmlTextarea": "<ul class=\"wrapper\">\n  <li><img src=\"portrait.jpg\" alt=\"placeholder\"></li>\n  <li class=\"landscape\"><img src=\"landscape.jpg\" alt=\"placeholder\"></li>\n  <li class=\"landscape\"><img src=\"landscape.jpg\" alt=\"placeholder\"></li>\n  <li class=\"landscape\"><img src=\"landscape.jpg\" alt=\"placeholder\"></li>\n  <li class=\"landscape\"><img src=\"landscape.jpg\" alt=\"placeholder\"></li>\n  <li><img src=\"portrait.jpg\" alt=\"placeholder\"></li>\n  <li><img src=\"portrait.jpg\" alt=\"placeholder\"></li>\n  <li><img src=\"portrait.jpg\" alt=\"placeholder\"></li>\n</ul>",
+    "consoleErrors": []
+  }
+}
